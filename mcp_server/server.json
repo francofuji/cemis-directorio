@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.francofuji/cemis-directorio",
+  "description": "Directorio de empresas cubanas, oportunidades de negocio y reformas económicas 2026 (cemis.io)",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cemis.io/mcp"
+    }
+  ]
+}
